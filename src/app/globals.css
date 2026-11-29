@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+:root {
+  --color-background: #000000;
+  --color-navbar: #000000;
+  --color-card: #15171D;
+  --color-primary: #CCFF00;
+  --color-muted: #6B7280;
+}
+
+.custom-navbar {
+  background-color: var(--color-navbar);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-inter), sans-serif;
+}
+
+.font-oswald {
+  font-family: var(--font-oswald), sans-serif;
+}
+
+.font-inter {
+  font-family: var(--font-inter), sans-serif;
+}
+
